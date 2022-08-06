@@ -1,6 +1,7 @@
-# Welcome! 
+# About
 
-I'm Nerya, I build some simple Class for work with JSON Data Storage NoSQL
+Hello everyone I'm Nerya, 
+And I build some simple Class for work with JSON Data Storage NoSQL,
 We can change JSON Files on our server simply.
 
 # So What we can do?
